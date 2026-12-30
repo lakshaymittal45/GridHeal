@@ -1,0 +1,10 @@
+{
+ "normal":"Normal operation",
+ "single":"Single feeder fault",
+ "transformer":"Transformer failure",
+ "multiple":"Simultaneous feeder outages",
+ "peak":"Peak load overload",
+ "solar":"Reduced solar output",
+ "limited":"Limited backup capacity",
+ "delay":"Communication delay"
+}

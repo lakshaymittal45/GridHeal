@@ -1,0 +1,13 @@
+﻿
+> test
+> vitest run
+
+
+ RUN  v4.1.12 D:/GridHeal- Smart Grid/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:38:03
+   Duration  729ms (transform 83ms, setup 0ms, import 411ms, tests 8ms, environment 0ms)
+

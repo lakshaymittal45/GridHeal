@@ -1,0 +1,7 @@
+python-docx
+python-pptx
+matplotlib
+playwright
+pywin32
+pymupdf
+black

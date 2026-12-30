@@ -1,0 +1,34 @@
+GridHeal | Windows PowerShell
+
+Open PowerShell in the project folder containing start.ps1.
+If you just cloned the repository, complete the first-time setup below.
+
+START BOTH SERVICES
+
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\start.ps1
+
+Open http://127.0.0.1:5173 in your browser.
+The first power-flow calculation can take a minute. Check the backend at
+http://127.0.0.1:8000/api/health if the page is still connecting.
+Run the start command only once while the services are running.
+
+FIRST-TIME SETUP
+
+Install Python 3.11 and Node.js 20.20 with npm. From the project folder run
+
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r backend\requirements.txt
+npm.cmd ci --prefix frontend
+
+Then run the start command above.
+
+OPTIONAL TWO-TERMINAL START
+
+Use these commands instead of start.ps1 to see logs and stop each service
+with Ctrl+C. Open both terminals in the project folder.
+
+Terminal 1
+.\.venv\Scripts\python.exe -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+
+Terminal 2
+npm.cmd run dev --prefix frontend -- --host 127.0.0.1 --strictPort

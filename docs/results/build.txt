@@ -1,0 +1,23 @@
+﻿
+> build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 3904 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                              0.44 kB │ gzip:   0.32 kB
+dist/assets/inter-vietnamese-wght-normal-BnELliOh.woff2      9.44 kB
+dist/assets/inter-greek-ext-wght-normal-C3crNfvN.woff2      10.53 kB
+dist/assets/inter-cyrillic-wght-normal-D0yUc97B.woff2       18.08 kB
+dist/assets/inter-greek-wght-normal-BtSaepdR.woff2          18.30 kB
+dist/assets/inter-cyrillic-ext-wght-normal-BG0jYTdU.woff2   25.00 kB
+dist/assets/inter-latin-wght-normal-CYcOjjCb.woff2          49.08 kB
+dist/assets/inter-latin-ext-wght-normal-DZcvxkTI.woff2      81.76 kB
+dist/assets/inter-extra-wght-normal-DV7v7bcN.woff2         105.64 kB
+dist/assets/index-CMah1p-E.css                              16.91 kB │ gzip:   5.66 kB
+dist/assets/index-D-Qud6xZ.js                              894.50 kB │ gzip: 274.95 kB
+dist/assets/City-D55NrfR2.js                               951.72 kB │ gzip: 252.02 kB
+
+✓ built in 1.97s
